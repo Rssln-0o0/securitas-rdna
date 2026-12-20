@@ -37,3 +37,6 @@ node_modules/
 # The shipped list of the game's pipelines is the owner's to add; its shaders never.
 /pipelines-list/*.bin
 /pipelines-list/*.txt
+
+# Private local project notes.
+/PLAN.md

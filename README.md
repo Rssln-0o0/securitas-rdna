@@ -2,7 +2,7 @@
 
 A personal Windows x64 fork of [VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna) for the Radeon RX 7700 XT. The goal is a steady **30 FPS** while driving across the map, with textures arriving on time and the existing image quality intact.
 
-**[Project plan](PLAN.md)** · [Benchmark route](PLAN.md#benchmark-route) · [Upstream guide](https://github.com/VGLALALA/vodka-rdna/blob/20b03d55a2f4e34706585714f9836d8be279c4a4/README.md)
+[Upstream guide](https://github.com/VGLALALA/vodka-rdna/blob/20b03d55a2f4e34706585714f9836d8be279c4a4/README.md)
 
 ## Current status
 
@@ -37,13 +37,13 @@ The version command checks that the CLI starts. It prints the Cargo package vers
 
 [Runtime](apps/larp/) · [Rust crates](crates/) · [Launcher](launcher/) · [Build scripts](scripts/)
 
-Start changes on `develop`. Promote verified changes to `main`. Keep `baseline/rdna` and `personal-baseline-0` fixed for comparisons.
+Create a short-lived feature branch from `main`. Submit a pull request, address CodeRabbit review findings and pass applicable GitHub CI checks before merging. Delete the feature branch after merging. Publish stable releases from `main` after milestone testing.
 
 <a id="using-it-from-vodkas-guide"></a>
 
 ## Upstream documentation and credits
 
-The [original English guide](https://github.com/VGLALALA/vodka-rdna/blob/20b03d55a2f4e34706585714f9836d8be279c4a4/README.md#using-it-from-vodkas-guide), [简体中文](README.zh-CN.md) and [changelog](CHANGELOG.md) describe the inherited project. The [project plan](PLAN.md) tracks Securitas-RDNA work.
+The [original English guide](https://github.com/VGLALALA/vodka-rdna/blob/20b03d55a2f4e34706585714f9836d8be279c4a4/README.md#using-it-from-vodkas-guide), [简体中文](README.zh-CN.md) and [changelog](CHANGELOG.md) describe the inherited project.
 
 Securitas-RDNA builds on [VGLALALA’s VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna), [skuza’s VODKA](https://github.com/skuza-oss/vodka) and the Xbox Series compatibility layer developed by the larp and VIctory communities. The project retains the [GPL-3.0-or-later license](LICENSE) and third-party notices.
 
